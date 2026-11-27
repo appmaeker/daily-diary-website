@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#7654aa">
+<meta name="description" content="Request deletion of Daily Diary account information or personal data.">
+<title>Account and Data Deletion | Daily Diary</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="brand" href="/"><span class="logo" aria-hidden="true">D</span>Daily Diary</a>
+<nav aria-label="Main navigation">
+<a href="/">Home</a>
+<a href="/privacy-policy.html">Privacy</a>
+<a href="/terms.html">Terms</a>
+<a href="/support.html">Support</a>
+</nav>
+</div>
+</header>
+<main>
+<article class="wrap legal">
+<span class="eyebrow">Your privacy choices</span>
+<h1>Account and Data Deletion</h1>
+<p>You can use this page to submit a request concerning your Daily Diary account information or other personal data.</p>
+
+<h2>Delete locally stored diary data</h2>
+<p>Back up any content you want to keep before deleting entries. You can delete individual entries in the app or remove locally stored application data through Android system settings.</p>
+<p>Clearing application storage or uninstalling the app may permanently delete entries and attachments stored locally. Separately exported backups must be managed independently.</p>
+
+<h2>Request deletion of account-related information</h2>
+<p>If you have used Google Sign-In or purchase-related account functionality, submit the request below. We may need to verify your identity securely before handling your request.</p>
+
+<div class="note">
+Account deletion does not automatically cancel Google Play subscriptions. Review and cancel active subscriptions through <a href="https://play.google.com/store/account/subscriptions">Google Play</a> if you no longer want recurring charges.
+</div>
+
+<form name="daily-diary-deletion" method="POST" action="/request-received.html" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="daily-diary-deletion">
+<p class="hidden"><label>Leave empty<input name="bot-field"></label></p>
+
+<label>Email associated with your request
+<input type="email" name="email" required autocomplete="email">
+</label>
+
+<label>Request type
+<select name="request-type" required>
+<option value="">Select request type</option>
+<option>Delete account and associated personal data</option>
+<option>Delete specific personal information</option>
+<option>Access my personal information</option>
+<option>Other privacy request</option>
+</select>
+</label>
+
+<label>Additional information (optional)
+<textarea name="details" maxlength="1500" placeholder="Briefly describe your request. Do not include passwords, diary entries or purchase tokens."></textarea>
+</label>
+
+<label class="check"><input type="checkbox" name="acknowledgement" required> I understand that this submits a request and does not immediately delete my account or local diary data.</label>
+
+<button class="button" type="submit">Submit privacy request</button>
+</form>
+
+<h2>Information that may need to be retained</h2>
+<p>Some records may need to be retained for legally required transaction records, security, fraud prevention or other lawful obligations. Applicable retention reasons will be explained during request handling.</p>
+
+<p>See our <a href="/privacy-policy.html">Privacy Policy</a> for further information.</p>
+</article>
+</main>
+<footer>
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<a class="brand" href="/">Daily Diary</a>
+<p>A personal space for your thoughts, memories and everyday moments.</p>
+<p>Android package: com.daily.personaldairy.notes</p>
+</div>
+<div>
+<strong>Legal</strong>
+<a href="/privacy-policy.html">Privacy Policy</a>
+<a href="/terms.html">Terms of Use</a>
+<a href="/subscriptions.html">Subscriptions and Refunds</a>
+<a href="/advertising.html">Advertising and Cookies</a>
+</div>
+<div>
+<strong>Help and Support</strong>
+<a href="/support.html">Contact Support</a>
+<a href="/delete-account.html">Account and Data Deletion</a>
+<a href="/faq.html">Frequently Asked Questions</a>
+<a href="/app-ads.txt">Authorized Ad Sellers</a>
+</div>
+</div>
+<div class="copyright">Copyright 2026 Daily Diary. All rights reserved.</div>
+</div>
+</footer>
+</body>
+</html>

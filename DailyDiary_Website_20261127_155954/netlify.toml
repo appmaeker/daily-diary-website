@@ -1,0 +1,22 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/privacy"
+  to = "/privacy-policy.html"
+  status = 301
+
+[[redirects]]
+  from = "/terms-of-use"
+  to = "/terms.html"
+  status = 301
+
+[[redirects]]
+  from = "/account-deletion"
+  to = "/delete-account.html"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/support.html"
+  status = 301
